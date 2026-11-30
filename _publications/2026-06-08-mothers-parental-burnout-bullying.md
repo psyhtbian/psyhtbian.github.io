@@ -1,5 +1,5 @@
 ---
-title: "How Does Mothers' Parental Burnout Longitudinally Predict Adolescent Bullying Perpetration and Victimization? The Mediating Role of Psychological Control Rather than Autonomy Support"
+title: "How Does Mothers’ Parental Burnout Longitudinally Predict Adolescent Bullying Perpetration and Victimization? The Mediating Role of Psychological Control Rather than Autonomy Support"
 collection: publications
 category: manuscripts
 author_position: first
