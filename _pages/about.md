@@ -33,7 +33,6 @@ Research Keywords
 * Bullying perpetration/Bullying victimization
 * Depression/Anxiety/Loneliness
 * Digitalsophy
-* RI-CLPM/LCGM/LGCM
 
 First-author Publications
 ======
