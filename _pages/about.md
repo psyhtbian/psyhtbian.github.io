@@ -10,22 +10,22 @@ redirect_from:
 I am a Ph.D. student in developmental psychology at the Collaborative Innovation Center of Assessment for Basic Education Quality, Beijing Normal University.
 
 
-Education
-======
+## Education
+{: .homepage-section-title}
 
 * Ph.D. Student, Collaborative Innovation Center of Assessment for Basic Education Quality, Beijing Normal University, 2025-2028
 * Master of Education, Collaborative Innovation Center of Assessment for Basic Education Quality, Beijing Normal University, 2021-2024
 * Bachelor of Science, School of Psychology, Northwest Normal University, 2017-2021
 
-Research Interests
-======
+## Research Interests
+{: .homepage-section-title}
 
 * Parenting and family dynamics
 * Adolescent mental health
 * Longitudinal method
 
-Research Keywords
-======
+## Research Keywords
+{: .homepage-section-title}
 
 * Parental burnout
 * Psychological control/Autonomy support
@@ -34,8 +34,8 @@ Research Keywords
 * Depression/Anxiety/Loneliness
 * Digitalsophy
 
-First-author Publications
-======
+## First-author Publications
+{: .homepage-section-title}
 
 {% include base_path %}
 
@@ -51,8 +51,8 @@ Recommended citation in Chinese: {{ post.citation_chinese }}{% endif %}</p>
 {% endfor %}
 </ul>
 
-Co-authored Publications
-======
+## Co-authored Publications
+{: .homepage-section-title}
 
 <ul class="publication-list">
 {% assign coauthored_publications = site.publications | where: "author_position", "coauthored" | sort: "date" | reverse %}
