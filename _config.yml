@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Academic Homepage"
+title                    : "Ph.D. Student · Developmental Psychology"
 title_separator          : "-"
 name                     : &name "Haotian Bian"
 description              : &description "Ph.D. student in psychology at Beijing Normal University, studying parenting, family dynamics, and adolescent mental health."
