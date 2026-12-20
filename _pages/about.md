@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a Ph.D. student in developmental psychology at Beijing Normal University, affiliated with the Collaborative Innovation Center of Assessment for Basic Education Quality.
+I am a Ph.D. student in developmental psychology at the Collaborative Innovation Center of Assessment for Basic Education Quality, Beijing Normal University.
 
 
 Education
@@ -30,8 +30,8 @@ Research Keywords
 * Parental burnout
 * Psychological control/Autonomy support
 * Parent-child relationship/Parent-child communication
-* Depression/Anxiety/Loneliness
 * Bullying perpetration/Bullying victimization
+* Depression/Anxiety/Loneliness
 * Digitalsophy
 * RI-CLPM/LCGM/LGCM
 
